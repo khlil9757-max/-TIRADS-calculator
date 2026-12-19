@@ -1,0 +1,1 @@
+TI RADS Calculator. This interactive tool calculates thyroid lesion risk using the ACR TI RADS criteria to guide management and follow-up decisions. Simply select the features that match your ultrasound findings to view the calculated risk level and recommendations.
